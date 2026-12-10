@@ -42,7 +42,6 @@ button {
     font-family: inherit;
 }
 
-
 /* =================================
    CABEÇALHO
 ================================= */
@@ -66,10 +65,45 @@ header {
     height: auto;
 }
 
-nav {
+/* BOTÃO HAMBÚRGUER */
+
+.menu-mobile {
     display: flex;
     align-items: center;
-    gap: 30px;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: var(--branco);
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.menu-mobile:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* MENU SUSPENSO */
+
+nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 6%;
+    min-width: 230px;
+    padding: 22px;
+    background-color: var(--rosa-principal);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    border-radius: 0 0 14px 14px;
+    box-shadow: 0 8px 18px rgba(75, 46, 36, 0.18);
+}
+
+nav.menu-aberto {
+    display: flex;
 }
 
 nav a {
@@ -99,7 +133,6 @@ nav a:hover::after {
     width: 100%;
 }
 
-
 /* =================================
    BOTÕES
 ================================= */
@@ -122,7 +155,6 @@ nav a:hover::after {
     color: var(--marrom);
     transform: translateY(-3px);
 }
-
 
 /* =================================
    INÍCIO
@@ -173,8 +205,6 @@ nav a:hover::after {
     gap: 12px;
 }
 
-/* Segundo botão com visual mais discreto */
-
 .inicio-botoes .botao:nth-child(2) {
     background-color: var(--branco);
     color: var(--rosa-principal);
@@ -186,23 +216,17 @@ nav a:hover::after {
     color: var(--branco);
 }
 
-.inicio-imagem {
-    flex: 1;
-}
-
-.inicio-imagem img {
-    width: 100%;
-    height: 440px;
-    object-fit: cover;
-    border-radius: 24px;
-    box-shadow: 0 15px 35px rgba(75, 46, 36, 0.15);
+.inicio-logo {
+    flex: 0 0 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .logo-assinatura {
-    width: 125px;
-    margin-top: 25px;
+    width: 210px;
+    height: auto;
 }
-
 
 /* =================================
    TÍTULOS DAS SEÇÕES
@@ -237,7 +261,6 @@ nav a:hover::after {
     line-height: 1.8;
 }
 
-
 /* =================================
    GALERIA DE FOTOS
 ================================= */
@@ -248,24 +271,28 @@ nav a:hover::after {
     background-color: var(--branco);
 }
 
+.cardapio.galeria {
+    padding: 40px 6%;
+}
+
 .cardapio .titulo-secao,
 .galeria .titulo-secao {
-    margin-bottom: 40px;
+    margin-bottom: 20px;
 }
 
 .galeria-destaque {
-    max-width: 850px;
+    max-width: 600px;
     margin: auto;
     text-align: center;
 }
 
 .abrir-galeria {
     width: 100%;
-    height: 420px;
+    height: 250px;
     position: relative;
     overflow: hidden;
     border: none;
-    border-radius: 22px;
+    border-radius: 18px;
     padding: 0;
     cursor: pointer;
     background-color: var(--rosa-claro);
@@ -301,50 +328,39 @@ nav a:hover::after {
 }
 
 .galeria-overlay i {
-    font-size: 42px;
+    font-size: 36px;
 }
 
 .galeria-overlay strong {
-    font-size: 26px;
+    font-size: 23px;
 }
 
 .galeria-overlay small {
-    font-size: 15px;
-}
-
-.galeria-legenda {
-    margin-top: 18px;
-    color: var(--marrom);
     font-size: 14px;
 }
-
-.galeria-legenda i {
-    color: var(--rosa-principal);
-    margin-right: 5px;
-}
-
 
 /* BOTÃO DO CARDÁPIO DO DIA */
 
 .aviso-cardapio {
-    max-width: 850px;
-    margin: 35px auto 0;
-    padding: 22px 25px;
-    background-color: var(--rosa-claro);
-    border: 1px solid rgba(239, 104, 104, 0.15);
-    border-radius: 16px;
+    max-width: 600px;
+    margin: 18px auto 0;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
     text-align: center;
 }
 
 .aviso-cardapio .botao {
     display: inline-block;
+    padding: 9px 18px;
+    font-size: 14px;
 }
 
 .aviso-cardapio .botao i {
-    margin-right: 7px;
-    font-size: 18px;
+    margin-right: 6px;
+    font-size: 16px;
 }
-
 
 /* =================================
    JANELA DA GALERIA
@@ -433,128 +449,142 @@ body.galeria-aberta {
     overflow: hidden;
 }
 
-
 /* =================================
    EVENTOS
 ================================= */
 
 .eventos {
-    padding: 95px 6%;
-    background-color: var(--rosa-claro);
+    padding: 40px 5%;
+    background-color: #f5e8dc;
 }
 
 .eventos-conteudo {
-    max-width: 1200px;
-    margin: auto;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
     display: flex;
     align-items: center;
-    gap: 60px;
+    justify-content: space-between;
+    gap: 8%;
 }
 
 .eventos-imagem {
-    flex: 1;
+    width: 38%;
+    flex-shrink: 0;
 }
 
 .eventos-imagem img {
     width: 100%;
-    height: 410px;
+    height: 270px;
     object-fit: cover;
-    border-radius: 22px;
-    box-shadow: 0 12px 30px rgba(75, 46, 36, 0.13);
+    display: block;
+    border-radius: 14px;
 }
 
 .eventos-texto {
-    flex: 1;
+    width: 45%;
+    max-width: 550px;
 }
 
 .eventos-texto span {
     color: var(--rosa-principal);
-    text-transform: uppercase;
     font-weight: bold;
-    letter-spacing: 2px;
-    font-size: 13px;
 }
 
 .eventos-texto h2 {
     color: var(--marrom);
-    font-size: 34px;
+    font-size: 27px;
     line-height: 1.3;
-    margin: 12px 0 18px;
+    margin: 10px 0 15px;
 }
 
 .eventos-texto p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 28px;
+    color: var(--marrom);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 18px;
 }
-
 
 /* =================================
    AVALIAÇÕES
-   MANTIDO COMO ESTAVA
 ================================= */
 
 .avaliacoes {
-    padding: 85px 6%;
+    padding: 50px 6%;
     background-color: var(--rosa-principal);
 }
 
-.avaliacoes .titulo-secao h2,
-.avaliacoes .titulo-secao p,
+.avaliacoes .titulo-secao {
+    margin-bottom: 25px;
+}
+
+.avaliacoes .titulo-secao h2 {
+    color: var(--branco);
+    font-size: 27px;
+}
+
+.avaliacoes .titulo-secao p {
+    color: var(--branco);
+    font-size: 14px;
+}
+
 .avaliacoes .titulo-secao span {
     color: var(--branco);
+    font-size: 11px;
 }
 
 .avaliacao-conteudo {
-    max-width: 750px;
+    max-width: 580px;
     margin: auto;
-    padding: 45px 35px;
+    padding: 28px 25px;
     background-color: var(--rosa-claro);
     border: 1px solid rgba(255, 255, 255, 0.4);
-    border-radius: 22px;
+    border-radius: 18px;
     text-align: center;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
 .avaliacao-icone {
-    width: 75px;
-    height: 75px;
-    margin: 0 auto 20px;
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 13px;
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: var(--branco);
     color: var(--rosa-principal);
     border-radius: 50%;
-    font-size: 32px;
+    font-size: 24px;
 }
 
 .avaliacao-conteudo h3 {
     color: var(--marrom);
-    font-size: 25px;
-    margin-bottom: 15px;
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
 .avaliacao-conteudo p {
     max-width: 570px;
-    margin: 0 auto 25px;
+    margin: 0 auto 18px;
     color: var(--marrom);
-    font-size: 17px;
-    line-height: 1.8;
+    font-size: 14px;
+    line-height: 1.6;
 }
 
 .avaliacao-conteudo .botao {
     display: inline-block;
+    padding: 10px 20px;
     background-color: var(--branco);
     color: var(--marrom);
     border: 2px solid var(--branco);
+    font-size: 13px;
     font-weight: bold;
 }
 
 .avaliacao-conteudo .botao i {
     color: #25D366;
     margin-right: 7px;
-    font-size: 18px;
+    font-size: 16px;
 }
 
 .avaliacao-conteudo .botao:hover {
@@ -570,76 +600,62 @@ body.galeria-aberta {
 
 .avaliacao-observacao {
     display: block;
-    margin-top: 20px;
+    margin-top: 13px;
     color: var(--marrom);
-    font-size: 13px;
+    font-size: 11px;
     font-style: italic;
 }
-
 
 /* =================================
    CONTATO
 ================================= */
 
 .contato {
-    padding: 90px 6%;
+    padding: 50px 6%;
     background-color: var(--branco);
 }
 
 .contato-container {
-    max-width: 1200px;
-    margin: auto;
+    max-width: 850px;
+    margin: 30px auto 0;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
+    gap: 18px;
 }
 
 .contato-card {
-    background-color: var(--rosa-claro);
-    padding: 38px 25px;
+    padding: 22px 15px;
+    background-color: #fff8ef;
+    border-radius: 15px;
     text-align: center;
-    border: 1px solid rgba(239, 104, 104, 0.16);
-    border-radius: 20px;
-    box-shadow: 0 8px 25px rgba(75, 46, 36, 0.06);
-    transition: 0.3s ease;
-}
-
-.contato-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 14px 30px rgba(75, 46, 36, 0.11);
-    border-color: var(--rosa-principal);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
 }
 
 .contato-card > i {
+    font-size: 25px;
     color: var(--rosa-principal);
-    font-size: 34px;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .contato-card h3 {
     color: var(--marrom);
-    font-size: 21px;
-    margin-bottom: 12px;
+    font-size: 17px;
+    margin-bottom: 8px;
 }
 
 .contato-card p {
     color: var(--marrom);
-    font-size: 16px;
-    margin-bottom: 18px;
-}
-
-.contato-card .fa-instagram {
-    color: var(--rosa-principal);
-}
-
-.contato-card .fa-whatsapp {
-    color: #25D366;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 12px;
 }
 
 .contato-card .botao {
-    margin-top: 5px;
+    display: inline-block;
+    padding: 9px 14px;
+    font-size: 12px;
+    margin-top: 3px;
 }
-
 
 /* =================================
    RODAPÉ
@@ -708,7 +724,6 @@ footer {
     font-size: 13px !important;
 }
 
-
 /* =================================
    WHATSAPP FLUTUANTE
 ================================= */
@@ -735,7 +750,6 @@ footer {
     background-color: #1ebe5d;
     transform: scale(1.1);
 }
-
 
 /* =================================
    VOLTAR AO TOPO
@@ -765,7 +779,6 @@ footer {
     transform: translateY(-4px);
 }
 
-
 /* =================================
    TABLETS
 ================================= */
@@ -774,14 +787,6 @@ footer {
 
     header {
         padding: 12px 4%;
-    }
-
-    nav {
-        gap: 15px;
-    }
-
-    nav a {
-        font-size: 14px;
     }
 
     .inicio-conteudo,
@@ -793,11 +798,18 @@ footer {
         font-size: 35px;
     }
 
+    .inicio-logo {
+        flex-basis: 170px;
+    }
+
+    .logo-assinatura {
+        width: 165px;
+    }
+
     .eventos-texto h2 {
         font-size: 29px;
     }
 }
-
 
 /* =================================
    CELULARES
@@ -806,28 +818,41 @@ footer {
 @media (max-width: 600px) {
 
     html {
-        scroll-padding-top: 130px;
+        scroll-padding-top: 85px;
     }
 
     header {
-        flex-direction: column;
+        min-height: 75px;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 8px 5%;
         gap: 10px;
-        padding: 10px 3%;
     }
 
     .logo img {
-        width: 65px;
+        width: 62px;
+    }
+
+    .menu-mobile {
+        font-size: 27px;
     }
 
     nav {
+        right: 0;
+        left: 0;
         width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 10px 16px;
+        min-width: 0;
+        padding: 18px 20px 22px;
+        align-items: center;
+        border-radius: 0 0 14px 14px;
     }
 
     nav a {
-        font-size: 13px;
+        font-size: 15px;
+    }
+
+    nav a::after {
+        bottom: -4px;
     }
 
     .inicio,
@@ -836,43 +861,73 @@ footer {
     .eventos,
     .avaliacoes,
     .contato {
-        padding: 60px 5%;
+        padding: 55px 5%;
     }
 
-    .inicio-conteudo,
-    .eventos-conteudo {
-        flex-direction: column;
-        text-align: center;
-        gap: 30px;
+    /* GALERIA */
+
+    .cardapio.galeria {
+        padding: 30px 5%;
+    }
+
+    .inicio-conteudo {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        text-align: left;
+    }
+
+    .inicio-texto {
+        flex: 1 1 0;
+        min-width: 0;
     }
 
     .inicio-texto h1 {
-        font-size: 30px;
+        font-size: 25px;
+        line-height: 1.2;
+        margin-bottom: 12px;
+        letter-spacing: -0.5px;
     }
 
     .inicio-texto h2 {
-        font-size: 22px;
+        font-size: 18px;
+        line-height: 1.3;
+        margin-bottom: 12px;
     }
 
     .inicio-texto p {
-        font-size: 16px;
+        font-size: 13px;
+        line-height: 1.6;
+        margin-bottom: 18px;
     }
 
     .inicio-botoes {
-        justify-content: center;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 9px;
     }
 
     .inicio-botoes .botao {
         width: 100%;
         text-align: center;
+        padding: 10px 9px;
+        font-size: 12px;
+        line-height: 1.3;
     }
 
-    .inicio-imagem img {
-        height: 280px;
+    .inicio-logo {
+        flex: 0 0 28%;
+        max-width: 115px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 
     .logo-assinatura {
-        margin: 25px auto 0;
+        width: 100%;
+        max-width: 115px;
+        margin: 0;
     }
 
     .titulo-secao h2 {
@@ -883,41 +938,40 @@ footer {
         font-size: 15px;
     }
 
-    /* Galeria */
-
     .galeria-destaque {
         width: 100%;
     }
 
     .abrir-galeria {
-        height: 250px;
-        border-radius: 16px;
+        height: 160px;
+        border-radius: 14px;
     }
 
     .galeria-overlay i {
-        font-size: 34px;
+        font-size: 30px;
     }
 
     .galeria-overlay strong {
-        font-size: 21px;
+        font-size: 19px;
     }
 
-    .galeria-legenda {
-        font-size: 12px;
+    .galeria-overlay small {
+        font-size: 13px;
     }
 
     .aviso-cardapio {
-        margin-top: 25px;
-        padding: 20px 15px;
+        margin-top: 15px;
+        padding: 0;
     }
 
     .aviso-cardapio .botao {
-        width: 100%;
-        text-align: center;
-        padding: 13px 12px;
+        width: auto;
+        max-width: 100%;
+        padding: 9px 13px;
+        font-size: 12px;
     }
 
-    /* Janela da galeria */
+    /* MODAL DA GALERIA */
 
     .galeria-modal {
         padding: 12px;
@@ -952,56 +1006,140 @@ footer {
         right: 0;
     }
 
-    /* Eventos */
+    /* EVENTOS NO CELULAR */
+
+    .eventos {
+        padding: 30px 4%;
+    }
+
+    .eventos-conteudo {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .eventos-imagem {
+        width: 40%;
+        max-width: none;
+        flex-shrink: 0;
+    }
 
     .eventos-imagem img {
-        height: 280px;
+        width: 100%;
+        height: 145px;
+        object-fit: cover;
+    }
+
+    .eventos-texto {
+        width: 56%;
+        max-width: none;
+        text-align: left;
     }
 
     .eventos-texto h2 {
-        font-size: 27px;
+        font-size: 18px;
+        margin: 6px 0 8px;
     }
 
     .eventos-texto p {
-        font-size: 16px;
+        font-size: 12px;
+        line-height: 1.5;
+        margin-bottom: 10px;
     }
 
     .eventos-texto .botao {
-        width: 100%;
+        width: auto;
+        padding: 8px 10px;
+        font-size: 11px;
         text-align: center;
     }
 
-    /* Avaliações */
+    /* AVALIAÇÕES NO CELULAR */
+
+    .avaliacoes {
+        padding: 35px 5%;
+    }
+
+    .avaliacoes .titulo-secao {
+        margin-bottom: 20px;
+    }
+
+    .avaliacoes .titulo-secao h2 {
+        font-size: 23px;
+    }
+
+    .avaliacoes .titulo-secao p {
+        font-size: 13px;
+    }
 
     .avaliacao-conteudo {
-        padding: 35px 20px;
+        padding: 23px 17px;
+    }
+
+    .avaliacao-icone {
+        width: 48px;
+        height: 48px;
+        font-size: 21px;
+        margin-bottom: 11px;
     }
 
     .avaliacao-conteudo h3 {
-        font-size: 21px;
+        font-size: 18px;
     }
 
     .avaliacao-conteudo p {
-        font-size: 16px;
+        font-size: 13px;
+        line-height: 1.5;
     }
 
     .avaliacao-conteudo .botao {
-        width: 100%;
-        text-align: center;
+        width: auto;
+        padding: 9px 15px;
+        font-size: 12px;
     }
 
-    /* Contato */
+    /* CONTATO NO CELULAR */
+
+    .contato {
+        padding: 35px 5%;
+    }
 
     .contato-container {
-        grid-template-columns: 1fr;
-        gap: 18px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 22px;
     }
 
     .contato-card {
-        padding: 30px 20px;
+        padding: 17px 9px;
+        border-radius: 12px;
     }
 
-    /* Botões flutuantes */
+    .contato-card > i {
+        font-size: 21px;
+        margin-bottom: 8px;
+    }
+
+    .contato-card h3 {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+
+    .contato-card p {
+        font-size: 11px;
+        line-height: 1.5;
+        margin-bottom: 9px;
+    }
+
+    .contato-card .botao {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    /* BOTÕES FLUTUANTES */
 
     .whatsapp-flutuante {
         width: 55px;
@@ -1023,6 +1161,102 @@ footer {
     }
 }
 
+/* =================================
+   CELULARES PEQUENOS
+================================= */
+
+@media (max-width: 380px) {
+
+    .inicio {
+        padding: 45px 4%;
+    }
+
+    .inicio-conteudo {
+        gap: 7px;
+    }
+
+    .inicio-texto h1 {
+        font-size: 22px;
+    }
+
+    .inicio-texto h2 {
+        font-size: 16px;
+    }
+
+    .inicio-texto p {
+        font-size: 12px;
+    }
+
+    .inicio-logo {
+        flex-basis: 26%;
+    }
+
+    .inicio-botoes .botao {
+        font-size: 11px;
+        padding: 9px 6px;
+    }
+
+    /* EVENTOS */
+
+    .eventos-imagem {
+        width: 38%;
+    }
+
+    .eventos-texto {
+        width: 59%;
+    }
+
+    .eventos-texto h2 {
+        font-size: 16px;
+    }
+
+    .eventos-texto p {
+        font-size: 11px;
+    }
+
+    .eventos-texto .botao {
+        font-size: 10px;
+        padding: 7px 8px;
+    }
+
+    /* AVALIAÇÕES */
+
+    .avaliacao-conteudo {
+        padding: 20px 14px;
+    }
+
+    .avaliacao-conteudo h3 {
+        font-size: 17px;
+    }
+
+    .avaliacao-conteudo p {
+        font-size: 12px;
+    }
+
+    /* CONTATO */
+
+    .contato-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .contato-card {
+        padding: 15px 6px;
+    }
+
+    .contato-card h3 {
+        font-size: 13px;
+    }
+
+    .contato-card p {
+        font-size: 10px;
+    }
+
+    .contato-card .botao {
+        padding: 6px 7px;
+        font-size: 9px;
+    }
+}
 
 /* =================================
    ACESSIBILIDADE
@@ -1031,6 +1265,12 @@ footer {
 ::selection {
     background-color: var(--rosa-principal);
     color: var(--branco);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--marrom);
+    outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {
