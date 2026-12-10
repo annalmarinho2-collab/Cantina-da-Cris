@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cantina da Cris | Comida Caseira</title>
+
+    <meta name="description" content="Cantina da Tia Cris: comida caseira feita com amor! Conheça nossas delícias e contrate nossa cantina para seu evento.">
+    <meta name="theme-color" content="#EF6868">
+
+    <link rel="icon" type="image/png" href="img/Logo Cantina da Cris com Amor.png">
+    <link rel="apple-touch-icon" href="img/Logo Cantina da Cris com Amor.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">
+            <img src="img/Logo Cantina da Cris com Amor.png" alt="Logo Cantina da Tia Cris">
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Fotos</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#avaliacoes">Avaliações</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- INÍCIO -->
+    <section class="inicio" id="inicio">
+        <div class="inicio-conteudo">
+
+            <div class="inicio-texto">
+                <h1>Bem-vindo à Cantina da Cris!</h1>
+
+                <h2>Comida caseira feita com amor!</h2>
+
+                <p>
+                    Sabor de comida feita em casa, com carinho,
+                    qualidade e aquele tempero especial que faz
+                    toda a diferença.
+                </p>
+
+                <div class="inicio-botoes">
+
+                    <a href="#cardapio" class="botao">
+                        Conheça nossas delícias
+                    </a>
+
+                    <a href="https://wa.me/5531983279753"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="botao">
+                        Faça seu pedido
+                    </a>
+
+                </div>
+
+                <img class="logo-assinatura"
+                     src="img/Logo Cantina da Cris com Amor.png"
+                     alt="Cantina da Cris">
+            </div>
+
+            <div class="inicio-imagem">
+                <img src="img/foto5.jpeg"
+                     alt="Ambiente da Cantina da Cris">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="galeria cardapio" id="cardapio">
+
+        <div class="titulo-secao">
+            <span>Nossas delícias</span>
+
+            <h2>Um pouquinho dos nossos pratos!</h2>
+
+            <p>
+                Comida caseira preparada com carinho, sabor e
+                aquele gostinho de quero mais.
+            </p>
+        </div>
+
+        <div class="galeria-destaque">
+
+            <button class="abrir-galeria"
+                    id="abrirGaleria"
+                    type="button">
+
+                <img src="img/foto1.jpeg"
+                     alt="Conheça os pratos da Cantina da Tia Cris">
+
+                <span class="galeria-overlay">
+                    <i class="fa-solid fa-images"></i>
+
+                    <strong>Ver nossa galeria</strong>
+
+                    <small>Confira nossas 15 fotos</small>
+                </span>
+
+            </button>
+
+            <p class="galeria-legenda">
+                <i class="fa-solid fa-camera"></i>
+                Um pouquinho do carinho que colocamos em cada prato!
+            </p>
+
+        </div>
+
+        <div class="aviso-cardapio">
+
+            <a href="https://wa.me/5531983279753?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20o%20card%C3%A1pio%20de%20hoje."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="botao">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                Consulte nosso cardápio do dia
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- JANELA DA GALERIA -->
+    <div class="galeria-modal"
+         id="galeriaModal"
+         aria-hidden="true">
+
+        <div class="galeria-modal-conteudo"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Galeria de fotos da Cantina da Cris">
+
+            <!-- FECHAR -->
+            <button class="fechar-galeria"
+                    id="fecharGaleria"
+                    type="button"
+                    aria-label="Fechar galeria">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <!-- FOTO ANTERIOR -->
+            <button class="seta-galeria seta-anterior"
+                    id="fotoAnterior"
+                    type="button"
+                    aria-label="Foto anterior">
+
+                <i class="fa-solid fa-chevron-left"></i>
+
+            </button>
+
+            <!-- IMAGEM -->
+            <img src="img/foto1.jpeg"
+                 id="imagemGaleria"
+                 alt="Foto da Cantina da Cris">
+
+            <!-- PRÓXIMA FOTO -->
+            <button class="seta-galeria seta-proxima"
+                    id="proximaFoto"
+                    type="button"
+                    aria-label="Próxima foto">
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+            <!-- CONTADOR -->
+            <div class="contador-galeria" id="contadorGaleria">
+                1 / 15
+            </div>
+
+        </div>
+    </div>
+
+    <!-- EVENTOS -->
+    <section class="eventos" id="eventos">
+
+        <div class="eventos-conteudo">
+
+            <div class="eventos-imagem">
+                <img src="img/comemoracao.jpeg"
+                     alt="Comemoração com comida da Cantina da Cris">
+            </div>
+
+            <div class="eventos-texto">
+
+                <span>Momentos especiais</span>
+
+                <h2>Contrate a Cantina da Cris para seu evento!</h2>
+
+                <p>
+                    Levamos o sabor da comida caseira até o seu evento!
+                    Conte com a gente para tornar sua comemoração
+                    ainda mais especial, com comida preparada com
+                    muito carinho e dedicação.
+                </p>
+
+                <a href="https://wa.me/5531983279753?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20evento."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="botao">
+
+                    Solicitar orçamento pelo WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section class="avaliacoes" id="avaliacoes">
+
+        <div class="titulo-secao">
+
+            <span>Nosso carinho por você</span>
+
+            <h2>Sua opinião é muito importante!</h2>
+
+            <p>
+                Ajude a Cantina da Cris a melhorar cada vez mais.
+            </p>
+
+        </div>
+
+        <div class="avaliacao-conteudo">
+
+            <div class="avaliacao-icone">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <h3>Já experimentou nossa comida?</h3>
+
+            <p>
+                Queremos saber o que você achou!
+                Sua opinião é muito especial para nós e nos ajuda
+                a continuar levando sabor e carinho até você.
+            </p>
+
+            <a href="https://wa.me/5531983279753?text=Ol%C3%A1%21%20Gostaria%20de%20deixar%20minha%20opini%C3%A3o%20sobre%20a%20Cantina%20da%20Tia%20Cris."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="botao">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                Deixar minha opinião
+
+            </a>
+
+            <span class="avaliacao-observacao">
+                Agradecemos pela confiança e preferência!
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+
+        <div class="titulo-secao">
+
+            <span>Fale com a gente</span>
+
+            <h2>Entre em contato</h2>
+
+            <p>Será um prazer receber você!</p>
+
+        </div>
+
+        <div class="contato-container">
+
+            <!-- ENDEREÇO -->
+            <div class="contato-card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>Nosso endereço</h3>
+
+                <p>
+                    Av. Um, nº 804, Dumaville<br>
+                    Esmeraldas - MG<br>
+                    CEP 35803-074
+                </p>
+
+            </div>
+
+            <!-- HORÁRIO -->
+            <div class="contato-card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h3>Funcionamento</h3>
+
+                <p>
+                    Domingo a domingo<br>
+                    Das 09h às 14h
+                </p>
+
+            </div>
+
+            <!-- WHATSAPP -->
+            <div class="contato-card">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <h3>WhatsApp</h3>
+
+                <p>(31) 98327-9753</p>
+
+                <a href="https://wa.me/5531983279753"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="botao">
+
+                    Falar pelo WhatsApp
+
+                </a>
+
+            </div>
+
+            <!-- INSTAGRAM -->
+            <div class="contato-card">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                <h3>Instagram</h3>
+
+                <p>@cantinada_criss</p>
+
+                <a href="https://www.instagram.com/cantinada_criss/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="botao">
+
+                    Visitar Instagram
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="rodape-conteudo">
+
+            <img src="img/Logo Cantina da Cris com Amor.png"
+                 alt="Logo Cantina da Cris">
+
+            <p>
+                Cantina da Cris — Comida caseira feita com amor!
+            </p>
+
+            <div class="rodape-redes">
+
+                <a href="https://wa.me/5531983279753"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+                <a href="https://www.instagram.com/cantinada_criss/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 Cantina da Cris. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/5531983279753"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="whatsapp-flutuante"
+       aria-label="Conversar pelo WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <!-- VOLTAR AO TOPO -->
+    <a href="#inicio"
+       class="voltar-topo"
+       aria-label="Voltar ao topo">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </a>
+
+    <!-- CONTROLES DA GALERIA -->
+    <script>
+        const fotos = Array.from(
+            { length: 15 },
+            (_, i) => `img/foto${i + 1}.jpeg`
+        );
+
+        const modal = document.getElementById("galeriaModal");
+        const imagem = document.getElementById("imagemGaleria");
+        const contador = document.getElementById("contadorGaleria");
+
+        const abrir = document.getElementById("abrirGaleria");
+        const fechar = document.getElementById("fecharGaleria");
+        const anterior = document.getElementById("fotoAnterior");
+        const botaoProxima = document.getElementById("proximaFoto");
+
+        let fotoAtual = 0;
+
+        function mostrarFoto() {
+            imagem.src = fotos[fotoAtual];
+
+            imagem.alt = `Foto ${fotoAtual + 1} da Cantina da Cris`;
+
+            contador.textContent = `${fotoAtual + 1} / ${fotos.length}`;
+        }
+
+        function abrirModal() {
+            fotoAtual = 0;
+
+            mostrarFoto();
+
+            modal.classList.add("ativo");
+
+            modal.setAttribute("aria-hidden", "false");
+
+            document.body.classList.add("galeria-aberta");
+
+            fechar.focus();
+        }
+
+        function fecharModal() {
+            modal.classList.remove("ativo");
+
+            modal.setAttribute("aria-hidden", "true");
+
+            document.body.classList.remove("galeria-aberta");
+
+            abrir.focus();
+        }
+
+        function avancarFoto() {
+            fotoAtual = (fotoAtual + 1) % fotos.length;
+
+            mostrarFoto();
+        }
+
+        function voltarFoto() {
+            fotoAtual = (fotoAtual - 1 + fotos.length) % fotos.length;
+
+            mostrarFoto();
+        }
+
+        // ABRIR E FECHAR A GALERIA
+        abrir.addEventListener("click", abrirModal);
+
+        fechar.addEventListener("click", fecharModal);
+
+        // PASSAR AS FOTOS
+        botaoProxima.addEventListener("click", avancarFoto);
+
+        anterior.addEventListener("click", voltarFoto);
+
+        // FECHAR CLICANDO FORA DA FOTO
+        modal.addEventListener("click", (evento) => {
+            if (evento.target === modal) {
+                fecharModal();
+            }
+        });
+
+        // CONTROLES PELO TECLADO
+        document.addEventListener("keydown", (evento) => {
+            if (!modal.classList.contains("ativo")) return;
+
+            if (evento.key === "Escape") {
+                fecharModal();
+            }
+
+            if (evento.key === "ArrowRight") {
+                avancarFoto();
+            }
+
+            if (evento.key === "ArrowLeft") {
+                voltarFoto();
+            }
+        });
+    </script>
+
+</body>
+</html>
